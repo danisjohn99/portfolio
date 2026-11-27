@@ -1,3 +1,5 @@
+<img width="381" height="380" alt="image" src="https://github.com/user-attachments/assets/29104b2d-5375-446e-a716-f98fb2486d92" />
+
 # DANIS JOHN
 ### Senior PHP Laravel Developer
 **SaaS Engineering · Backend Architecture · REST APIs · E-commerce**
